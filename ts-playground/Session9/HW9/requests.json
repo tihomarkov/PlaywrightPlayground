@@ -1,0 +1,72 @@
+[
+  {
+    "id": 101,
+    "title": "Garbage overflow near stadium",
+    "category": "Waste Management",
+    "priority": "Medium",
+    "isEmergency": false
+  },
+  {
+    "id": 102,
+    "title": "Burst water pipe on Vitosha Blvd",
+    "category": "Water & Utilities",
+    "priority": "Urgent",
+    "isEmergency": true
+  },
+  {
+    "id": 103,
+    "title": "",
+    "category": "Roads & Infrastructure",
+    "priority": "High",
+    "isEmergency": false
+  },
+  {
+    "id": 104,
+    "title": "Broken bench in Borisova Gradina",
+    "category": "Parks & Recreation",
+    "priority": "Low",
+    "isEmergency": false
+  },
+  {
+    "id": 105,
+    "title": "Street light flickering at crosswalk",
+    "category": "Public Safety",
+    "priority": "Medium",
+    "isEmergency": false
+  },
+  {
+    "id": 106,
+    "title": "Fallen tree blocking bike lane",
+    "category": "Parks & Recreation",
+    "priority": "Critical",
+    "isEmergency": true
+  },
+  {
+    "id": 107,
+    "title": "Deep pothole on Cherni Vrah Blvd",
+    "category": "Roads & Infrastructure",
+    "priority": "High",
+    "isEmergency": false
+  },
+  {
+    "id": 108,
+    "title": "Clogged storm drain after rain",
+    "category": "Water & Utilities",
+    "priority": "Medium",
+    "isEmergency": false
+  },
+  {
+    "id": 109,
+    "title": "Exposed electrical cables near bus stop",
+    "category": "Public Safety",
+    "priority": "Urgent",
+    "isEmergency": "yes"
+  },
+  {
+    "id": 110,
+    "title": "Illegal construction waste dump",
+    "category": "Waste Management",
+    "priority": "Low",
+    "isEmergency": false
+  }
+]
