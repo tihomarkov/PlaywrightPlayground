@@ -1,6 +1,6 @@
-import { overdueHours, slaHours } from './sla';
-import type { CategorySummary, InvalidEntry, Report, ReportLine, ServiceRequest } from './types';
-import { STATUSES } from './types';
+import { overdueHours, slaHours } from './sla.js';
+import type { CategorySummary, InvalidEntry, Report, ReportLine, ServiceRequest } from './types.js';
+import { STATUSES } from './types.js';
 
 export function buildReport(valid: readonly ServiceRequest[]): Report {
   const report: Report = {

@@ -1,4 +1,4 @@
-import type { ServiceRequest } from './types';
+import type { ServiceRequest } from './types.js';
 
 const HIGH_PRIORITY = 1;
 const MEDIUM_PRIORITY_MAX = 3;

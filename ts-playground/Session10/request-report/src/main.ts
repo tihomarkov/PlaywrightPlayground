@@ -1,6 +1,6 @@
-import { readRequests, writeSummary } from './io';
-import { buildCategoryReport, buildReport, printCategoryReport, printReport } from './report';
-import { validateAll } from './validation';
+import { readRequests, writeSummary } from './io.js';
+import { buildCategoryReport, buildReport, printCategoryReport, printReport } from './report.js';
+import { validateAll } from './validation.js';
 
 // Run with: npx tsx src/main.ts [path]   (default: data/requests.json)
 const INPUT_PATH = process.argv[2] ?? 'data/requests.json';
