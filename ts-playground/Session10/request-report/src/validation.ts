@@ -1,5 +1,5 @@
-import type { InvalidEntry, ServiceRequest, Status } from './types';
-import { STATUSES } from './types';
+import type { InvalidEntry, ServiceRequest, Status } from './types.js';
+import { STATUSES } from './types.js';
 
 const MIN_TITLE_LENGTH = 5;
 const MIN_PRIORITY = 1;
