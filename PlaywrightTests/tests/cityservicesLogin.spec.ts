@@ -30,7 +30,9 @@ test('Login as Citizen', async ({ page }) => {
   
 
   //Assert 
-  await expect(page).toHaveURL(/dashboard/);
+  // Assert
+  await expect(page).toHaveURL('http://localhost:5173/');
+  await expect(page.getByTestId('cs-user-menu-button')).toBeVisible();
 
 });
 
